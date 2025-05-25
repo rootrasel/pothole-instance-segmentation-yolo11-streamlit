@@ -3,6 +3,8 @@ from ultralytics import YOLO
 import numpy as np
 from PIL import Image
 
+import utils.transport
+import utils.session
 # Load model
 model = YOLO("model/best.pt")
 
