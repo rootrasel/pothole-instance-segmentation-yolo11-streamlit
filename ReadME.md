@@ -4,9 +4,8 @@ This project detects **potholes** in road images and videos using **YOLOv8 Insta
 
 <br/>
 
-## 📸 Sample Output
+## 📸 Pothole detection
 ![pothole_detection](![alt text](image-2.png))
-#![alt text](image-1.png)
 
 <br/>
 
